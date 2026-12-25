@@ -4,4 +4,4 @@ I'm a Computer Science student at the **University of Cincinnati** pursuing an U
 
 * **Current Focus:** Self-hosting containerized services on a hardened headless Ubuntu Server (`linux-homelab`), building full-stack web apps, and practicing offensive/defensive security labs.
 * **Core Stack:** `Python` · `C++` · `JavaScript` · `Java` · `SQL` · `Linux` · `Docker` · `Tailscale` · `Git`
-* **Portfolio & Links:** [wadeemu.me](https://wadeemu.me) · [LinkedIn](https://linkedin.com) · [wadeemu@gmail.com](mailto:wadeemu@gmail.com)
+* **Portfolio & Links:** [wadeemu.me](https://wadeemu.me) · [LinkedIn](https://www.linkedin.com/in/wadeemu/) · [wadeemu@gmail.com](mailto:wadeemu@gmail.com)
